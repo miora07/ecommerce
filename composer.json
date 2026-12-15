@@ -1,5 +1,5 @@
 {
     "require": {
-        "mikecao/flight": "*"
+        "mikecao/flight": "^3.19"
     }
 }

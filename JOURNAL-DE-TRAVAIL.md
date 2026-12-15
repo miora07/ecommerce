@@ -10,12 +10,12 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | P19 / Groupe A |
+| Date du TD |15 Decembre 2026|
+| Dépôt Git (URL) | https://github.com/miora07/ecommerce|
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant |https://192.168.20.5/ETU004685/ecommerce-20261215|
 
 ### Membres du groupe
 

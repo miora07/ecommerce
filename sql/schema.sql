@@ -13,3 +13,5 @@ create table produit(
     photo TEXT,
     categorie_id INTEGER
 )
+
+insert into produit (nom,prix,description,note,categorie_id) VALUES('short',25000,'short de sport',1)

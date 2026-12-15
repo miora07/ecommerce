@@ -21,8 +21,8 @@
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 |ANDRIAMAROMANA |Miora |ETU004695 |amiora03@gmail.com |miora07|
+| 2 |SOLOFONIRINA |Sitraka Ny Aina Fitia |ETU004685|fitia.solofonirina@gmail.com |aina-fitia|
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -34,7 +34,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |Miora et Fitia | |Fait | |
 | 1 | Table `categorie`, menu issu de la base | | | | |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |

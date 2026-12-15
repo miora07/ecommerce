@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "267e6615c782a7bd4049100726ef3638",
+    "content-hash": "823e92ae3d3deceb390860de731975bf",
     "packages": [
         {
             "name": "mikecao/flight",
